@@ -1,0 +1,5 @@
+{
+  "name": "Credit Card Statement Analyzer",
+  "description": "An application to upload and analyze password-protected credit card PDF statements. It extracts spending statistics, provides key insights, and highlights non-expense charges such as fees, interest, and taxes for Indian credit card users.",
+  "requestFramePermissions": []
+}
